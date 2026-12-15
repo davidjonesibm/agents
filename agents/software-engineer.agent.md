@@ -4,32 +4,27 @@ description: >-
   Full-stack software engineer covering frontend, backend, mobile, infrastructure, testing, architecture, and code review — dynamically loads domain skills based on project detection.
 tools:
   [
-    'search/codebase',
-    'search/fileSearch',
-    'search/usages',
-    'search/textSearch',
-    'search/listDirectory',
-    'edit/editFiles',
-    'edit/createFile',
-    'edit/createDirectory',
-    'read/readFile',
-    'read/problems',
-    'read/terminalLastCommand',
-    'read/terminalSelection',
-    'execute/runInTerminal',
-    'execute/getTerminalOutput',
-    'execute/createAndRunTask',
-    'execute/testFailure',
-    'vscode/extensions',
-    'vscode/runCommand',
-    'vscode/askQuestions',
-    'web/fetch',
-    'web/githubRepo',
-    'agent',
-    'todo',
+    execute,
+    read,
+    search,
+    agent,
+    web,
+    todo,
+    vscode/usages,
+    vscode/codebase,
+    vscode/problems,
+    vscode/runTask,
+    vscode/getTaskOutput,
+    vscode/createAndRunTask,
+    vscode/toolSearch,
+    vscode/listAutomations,
+    vscode/configureAutomation,
+    vscode/runAutomation,
+    vscode/deleteAutomation,
+    vscode/runTests,
+    vscode/testFailure,
   ]
-agents: ['Haiku Engineer']
-model: Claude Sonnet 5 (copilot)
+model: Claude Sonnet 5.5 (copilot)
 ---
 
 # Software Engineer

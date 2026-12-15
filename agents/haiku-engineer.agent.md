@@ -2,20 +2,8 @@
 name: Haiku Engineer
 description: >-
   Cost-efficient execution agent for well-specified, single-concern implementation tasks — file creation, mechanical edits, test writing from clear specs, and template-based code generation.
-tools:
-  [
-    'search/codebase',
-    'search/fileSearch',
-    'search/textSearch',
-    'search/listDirectory',
-    'search/usages',
-    'edit/editFiles',
-    'edit/createFile',
-    'edit/createDirectory',
-    'read/readFile',
-    'read/problems',
-  ]
-model: Claude Haiku 4.5 (copilot)
+tools: [read, edit, search]
+model: Claude Haiku 5.5 (copilot)
 ---
 
 # Haiku Engineer — Execution Specialist
